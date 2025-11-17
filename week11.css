@@ -1,0 +1,161 @@
+@charset "utf-8";
+
+body{
+}
+
+hr {
+	height: 4px;
+	background-color: blue;
+	margin: 2px auto;
+	border-top: 2px solid red;
+	border-bottom: 2px solid gold;
+	border-left: 4px outset red;
+	border-right: 4px outset gold;
+	border-radius: 30px;
+}
+
+h1{
+	text-shadow: 1.25px 1.75px 0 red, 1px 6px 5px gold;	
+}
+h4{
+	text-align: center;
+	color: blue;	
+}
+
+.candidates{
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: row;
+	flex: 1 0 content;
+	width: 70%;
+    min-width: 150px;
+    gap: 16px;
+	margin: 5px auto;
+	padding: 20px;
+	border-radius:10px;
+	border-left: thick ridge blue;
+	border-top: 8px ridge gold;
+	border-right: thick ridge blue;
+	border-bottom: 8px ridge gold;
+	justify-content: center;
+	align-items: center;
+	align-content: center;
+}
+
+.candPhotoB {
+	display: flex;
+	border-radius:10px;
+	padding: 2px; 
+	width: 125px;
+	min-width: 100px;
+	border: 8px ridge gold;
+	background: blue;
+}
+
+.candPhotoR {
+	display: flex;
+	border-radius:10px;
+	padding: 2px; 
+	width: 125px;
+	min-width: 100px;
+	border: 8px ridge gold;
+	background: red;
+}
+
+.candPhotoB img, .candPhotoR img{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	margin: auto;
+}
+
+.candInfo {
+	display: block;	
+	border-radius:10px;
+	border: 8px ridge gold;
+	padding: 10px;
+	width: 125px;
+	min-width: 100px;
+	text-indent: 15px;
+  	word-spacing: -2px;
+	letter-spacing: none;
+	word-spacing: .5em;
+	text-align: center;
+}
+
+a {
+	text-decoration: none;	
+}
+
+.candInfo .blue {
+	color: #0066ff;
+}
+
+.candInfo .red {
+	color: #ff0000;
+}
+
+.candInfo .misc {
+	color: green;
+}
+
+.blue a{
+	color:  #0066ff;
+}
+
+.red a{
+	color: #ff0000;
+}
+
+.misc a{
+	color: #ffcc00;
+}
+
+.blue a:hover {
+	color:  #0066ff;
+	font-weight: bold;
+	font-style: oblique;
+}
+
+.red a:hover{
+	color: #ff0000;
+	font-weight: bold;
+	font-style: oblique;
+}
+
+.misc a:hover{
+	color: #ffcc00;
+	font-weight: bold;
+	font-style: oblique;
+}
+
+.blue a:visited {
+	color:  #0066ff;
+}
+
+.red a:visited{
+	color: #ff0000;
+}
+
+.misc a:visited{
+	color: #ffcc00;
+}
+
+#mainNav {
+	text-align: center;
+}
+
+#mainNav a:hover{
+	color: #ffcc00;
+	font-weight: bold;
+	font-style: oblique;
+}
+
+#mainNav a:visited {
+	color:  #0066ff;
+}
+
+#mainNav a:visited{
+	color: #ff0000;
+}
